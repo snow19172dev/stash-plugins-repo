@@ -1,24 +1,28 @@
-# Template for creating Stash plugins source index
+Source index URL: [`https://snow19172dev.github.io/stash-plugins-repo/main/index.yml`](https://snow19172dev.github.io/stash-plugins-repo/main/index.yml)
 
-This template allows you to create a new repository with a few clicks with preconfigured GitHub action to publish your plugins source index. 
-_This assumes you already know how to create plugins for Stash. If you don't, first read [this](https://docs.stashapp.cc/in-app-manual/plugins/#creating-plugins)._
+## Installation
 
-## How to use it?
+The easiest way is to add the plugin source to Stash:
 
-1. Click **Use this template** > **Create a new repository**. 
-1. Choose a repository name and click **Create repository**.
-1. Open **Settings** and head to **Pages**.
-1. Under Build and deployment select the Source as GitHub Actions.
+1. In Stash, go to **Settings → Plugins**.
+2. Under **Available Plugins**, click **Add Source**.
+3. Enter a name (for example 'Stash Universal Performer Search Fork') and the source URL:
 
-Now add your plugins to [plugins](/plugins) directory and they will be automatically published to the source index.
+   ```
+   https://snow19172dev.github.io/stash-plugins-repo/main/index.yml
+   ```
 
-Source index URL: [`https://<your-username>.github.io/<repository-name>/main/index.yml`](https://<your-username>.github.io/<repository-name>/main/index.yml)
+4. Confirm, then tick **Stash Universal Performer Search Fork** in the list of available plugins and click **Install**.
+5. Hard-reload the page (Ctrl+F5) to ensure the JavaScript is loaded.
 
-## Share your plugins
+Updates are offered in the **Installed Plugins** section of the same page.
 
-- [Create a new topic](https://discourse.stashapp.cc/t/-/33) for your plugin on the community forum.
-- [Add your source index to the list](https://discourse.stashapp.cc/t/-/122) on the Stash community forum.
+## Manual Installation
+
+1. Put the folder `Stash Universal Performer Search Fork` into the plugin directory of Stash (next to `config.yml`, typically `~/.stash/plugins/`).
+2. In Stash, click **Reload plugins** under *Settings → Plugins*.
+3. Hard-reload the page (Ctrl+F5) to ensure that the JavaScript is loaded.
 
 ## License
 
-The default license is set to [AGPL-3.0](/LICENCE). Before publishing any plugins you can change it.
+The default license is set to [AGPL-3.0](/LICENCE).
